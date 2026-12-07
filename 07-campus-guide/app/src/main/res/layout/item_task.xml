@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/CampusListRow">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="16dp" android:paddingBottom="16dp" android:gravity="top">
+            <com.google.android.material.checkbox.MaterialCheckBox android:id="@+id/checkDone" android:layout_width="44dp" android:layout_height="44dp" android:contentDescription="@string/task_done"/>
+            <LinearLayout android:layout_height="wrap_content" android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:paddingStart="6dp">
+                <TextView style="@style/TextTitle" android:text="@string/task_title_hint" android:id="@+id/textTitle"/>
+                <TextView style="@style/TextEyebrow" android:text="@string/task_place" android:id="@+id/textPlace" android:layout_marginTop="5dp"/>
+                <TextView style="@style/TextEyebrow" android:text="@string/task_time_hint" android:id="@+id/textTime" android:layout_marginTop="9dp" android:fontFamily="monospace" android:textColor="@color/primary"/>
+            </LinearLayout>
+            <ImageButton style="@style/IconButton" android:id="@+id/buttonMore" android:src="@drawable/ic_more" android:contentDescription="@string/task_more"/>
+        </LinearLayout>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/line"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

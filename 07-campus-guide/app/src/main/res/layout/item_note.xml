@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/CampusListRow" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="14dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <LinearLayout android:layout_height="wrap_content" android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1">
+                <TextView style="@style/TextEyebrow" android:text="@string/personal" android:id="@+id/textCategory"/>
+                <TextView style="@style/TextTitle" android:text="@string/note_placeholder" android:id="@+id/textTitle" android:layout_marginTop="7dp" android:textSize="15sp"/>
+            </LinearLayout>
+            <ImageButton style="@style/IconButton" android:id="@+id/buttonFavorite" android:src="@drawable/ic_star" android:contentDescription="@string/favorite_add"/>
+        </LinearLayout>
+        <TextView style="@style/TextBody" android:text="@string/note_placeholder" android:id="@+id/textPreview" android:layout_marginTop="8dp" android:maxLines="2" android:ellipsize="end"/>
+        <TextView style="@style/TextEyebrow" android:text="@string/note_placeholder" android:id="@+id/textUpdated" android:layout_marginTop="12dp"/>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/line" android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

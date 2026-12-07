@@ -1,0 +1,21 @@
+XML + View Binding audit - 2026-12-07
+
+04-internal-storage: PASS
+  XML layouts: 1
+  View Binding enabled; no Compose.
+  Final source ZIP matches project; only README.md Markdown files included.
+
+05-camera-capture: PASS
+  XML layouts: 1
+  View Binding enabled; no Compose.
+  Final source ZIP matches project; only README.md Markdown files included.
+
+06-room-relations: PASS
+  XML layouts: 1
+  View Binding enabled; no Compose.
+  Final source ZIP matches project; only README.md Markdown files included.
+
+07-campus-guide: PASS
+  XML layouts: 13
+  View Binding enabled; no Compose.
+  Final source ZIP matches project; only README.md Markdown files included.

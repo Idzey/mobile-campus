@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/CampusListRow" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:minHeight="68dp" android:paddingTop="12dp" android:paddingBottom="12dp">
+            <ImageView android:id="@+id/imageCategory" android:layout_width="30dp" android:layout_height="30dp" android:padding="6dp" android:background="@drawable/bg_icon" android:src="@drawable/ic_pin" android:contentDescription="@null"/>
+            <LinearLayout android:layout_height="wrap_content" android:orientation="vertical" android:layout_width="0dp" android:layout_weight="1" android:paddingStart="12dp">
+                <TextView style="@style/TextTitle" android:text="@string/place_name" android:id="@+id/textName"/>
+                <TextView style="@style/TextEyebrow" android:text="@string/place_category" android:id="@+id/textCategory" android:layout_marginTop="4dp"/>
+            </LinearLayout>
+            <ImageView android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_chevron" app:tint="@color/muted" android:contentDescription="@null"/>
+        </LinearLayout>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/line"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

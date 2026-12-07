@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/navPlaces" android:title="@string/catalog_title" android:icon="@drawable/ic_services"/>
+    <item android:id="@+id/navNotes" android:title="@string/nav_notes" android:icon="@drawable/ic_book"/>
+    <item android:id="@+id/navPlan" android:title="@string/nav_plan" android:icon="@drawable/ic_calendar"/>
+</menu>

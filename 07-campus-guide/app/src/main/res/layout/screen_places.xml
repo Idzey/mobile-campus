@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="14dp" android:paddingBottom="24dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView style="@style/TextHero" android:text="@string/catalog_title" android:layout_width="0dp" android:layout_weight="1"/>
+            <com.google.android.material.button.MaterialButton style="@style/CompactButton" android:id="@+id/buttonAddPlace" android:text="@string/catalog_add" app:icon="@drawable/ic_plus"/>
+        </LinearLayout>
+        <TextView style="@style/TextBody" android:text="@string/catalog_subtitle" android:layout_marginTop="5dp"/>
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:hint="@string/catalog_search" app:startIconDrawable="@drawable/ic_search" app:startIconTint="@color/muted" app:endIconMode="clear_text" app:endIconTint="@color/muted">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/editPlaceSearch" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="14sp" android:inputType="text" android:maxLines="1"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.card.MaterialCardView style="@style/CampusCard" android:layout_marginTop="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="4dp" android:paddingTop="4dp" android:paddingBottom="4dp">
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                    <TextView style="@style/TextTitle" android:id="@+id/textSectionTitle" android:text="@string/all_sections"/>
+                    <TextView style="@style/TextEyebrow" android:id="@+id/textSectionSubtitle" android:layout_marginTop="3dp" android:text="@string/section_filter_hint" android:maxLines="1" android:ellipsize="end"/>
+                </LinearLayout>
+                <ImageButton style="@style/IconButton" android:id="@+id/buttonChooseSection" android:src="@drawable/ic_chevron" android:contentDescription="@string/choose_section"/>
+                <ImageButton style="@style/IconButton" android:id="@+id/buttonSectionMenu" android:src="@drawable/ic_more" android:contentDescription="@string/section_actions"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none" android:layout_marginTop="8dp">
+            <com.google.android.material.chip.ChipGroup android:id="@+id/categoryChips" android:layout_width="wrap_content" android:layout_height="wrap_content" app:singleSelection="true" app:selectionRequired="true" app:singleLine="true" app:chipSpacingHorizontal="6dp">
+                <com.google.android.material.chip.Chip style="@style/FilterChip" android:id="@+id/chipPlaceAll" android:text="@string/all" android:checked="true"/>
+                <com.google.android.material.chip.Chip style="@style/FilterChip" android:id="@+id/chipPlaceStudy" android:text="@string/study"/>
+                <com.google.android.material.chip.Chip style="@style/FilterChip" android:id="@+id/chipPlaceServices" android:text="@string/services"/>
+                <com.google.android.material.chip.Chip style="@style/FilterChip" android:id="@+id/chipPlaceLeisure" android:text="@string/leisure"/>
+            </com.google.android.material.chip.ChipGroup>
+        </HorizontalScrollView>
+        <TextView style="@style/TextEyebrow" android:id="@+id/textPlacesCount" android:text="@string/catalog_found" android:layout_marginTop="8dp" android:layout_marginBottom="10dp"/>
+        <TextView style="@style/TextBody" android:id="@+id/textPlacesEmpty" android:text="@string/catalog_empty" android:padding="16dp" android:visibility="gone"/>
+        <LinearLayout android:id="@+id/placeList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_list_group" android:paddingStart="12dp" android:paddingEnd="12dp"/>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

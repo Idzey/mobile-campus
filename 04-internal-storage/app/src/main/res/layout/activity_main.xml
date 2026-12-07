@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/page_background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/eyebrow" android:textColor="@color/accent" android:textSize="12sp" android:letterSpacing="0.08" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+            android:text="@string/title" android:textAppearance="@style/LabTitle" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+            android:text="@string/subtitle" android:textAppearance="@style/LabBody" />
+        <com.google.android.material.card.MaterialCardView style="@style/LabCard"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/editor_title" android:textAppearance="@style/LabHeading" />
+                <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="@string/input_hint">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/editContent"
+                        android:layout_width="match_parent" android:layout_height="wrap_content" android:minLines="4" android:maxLines="10"
+                        android:gravity="top|start" android:inputType="textMultiLine|textCapSentences" android:text="@string/sample_text" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.button.MaterialButton android:id="@+id/buttonSave"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="@string/save" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/buttonRead" style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/read" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/buttonClear" style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/clear_editor" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="@string/file_title" android:textAppearance="@style/LabHeading" />
+        <TextView android:id="@+id/textFileInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+            android:text="@string/no_file" android:textAppearance="@style/LabBody" android:textIsSelectable="true" />
+        <com.google.android.material.card.MaterialCardView style="@style/LabCard"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/result_title" android:textAppearance="@style/LabHeading" />
+                <TextView android:id="@+id/textResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                    android:text="@string/result_empty" android:textColor="@color/ink" android:textSize="16sp" android:textIsSelectable="true" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="@string/privacy" android:textAppearance="@style/LabBody" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

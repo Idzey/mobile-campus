@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Моя камера</string>
+    <string name="eyebrow">ПРАКТИКА 05 · КАМЕРА</string>
+    <string name="title">Поймайте момент</string>
+    <string name="subtitle">Откройте камеру, сделайте снимок и подтвердите его. Фотография появится здесь.</string>
+    <string name="preview_description">Последний сделанный снимок</string>
+    <string name="empty_preview">Ваш первый снимок\nпоявится здесь</string>
+    <string name="capture">Сделать снимок</string>
+    <string name="retake">Сделать новый снимок</string>
+    <string name="photo_title">Последняя фотография</string>
+    <string name="no_photo">Пока нет сохранённых фотографий.</string>
+    <string name="photo_info">%1$s\nРазмер: %2$d байт\n%3$s</string>
+    <string name="saved">Снимок сохранён.</string>
+    <string name="cancelled">Съёмка отменена. Предыдущий снимок сохранён.</string>
+    <string name="no_camera">На устройстве нет приложения камеры.</string>
+    <string name="capture_error">Не удалось открыть камеру или сохранить снимок.</string>
+    <string name="preview_error">Не удалось прочитать фотографию. Сделайте новый снимок.</string>
+    <string name="how_title">Как это работает</string>
+    <string name="how_text">1. Нажмите «Сделать снимок».\n2. Снимите фото в приложении камеры.\n3. Подтвердите снимок галочкой.\n\nПолноразмерное фото хранится в папке files/photos приложения. Последний снимок доступен после перезапуска.</string>
+</resources>

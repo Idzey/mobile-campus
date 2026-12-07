@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "theme": "dark only",
+  "feature": "place directory",
+  "total": 12,
+  "unit_tests": 5,
+  "instrumented_tests": 7,
+  "tests": [
+    {
+      "name": "allSectionsPreserveAllPlacesAndTheirOrder",
+      "class": "com.example.campusguide.PlaceSearchTest",
+      "status": "PASS"
+    },
+    {
+      "name": "searchUsesSectionNameAndTreatsYoAsYe",
+      "class": "com.example.campusguide.PlaceSearchTest",
+      "status": "PASS"
+    },
+    {
+      "name": "taskTimeValidationRejectsInvalidHoursAndMinutes",
+      "class": "com.example.campusguide.PlaceSearchTest",
+      "status": "PASS"
+    },
+    {
+      "name": "sectionCategoryAndQueryAreAppliedTogether",
+      "class": "com.example.campusguide.PlaceSearchTest",
+      "status": "PASS"
+    },
+    {
+      "name": "searchMatchesDescriptionIgnoringCase",
+      "class": "com.example.campusguide.PlaceSearchTest",
+      "status": "PASS"
+    },
+    {
+      "name": "deletingSectionRemovesPlacesButPreservesNotesAndTasks",
+      "class": "com.example.campusguide.CampusDatabaseTest",
+      "status": "PASS"
+    },
+    {
+      "name": "editingNoteKeepsLinksAndFavorite",
+      "class": "com.example.campusguide.CampusDatabaseTest",
+      "status": "PASS"
+    },
+    {
+      "name": "deletedAllSectionsAreNotReseeded",
+      "class": "com.example.campusguide.CampusDatabaseTest",
+      "status": "PASS"
+    },
+    {
+      "name": "movingPlaceToAnotherSectionKeepsNoteAndTaskLinks",
+      "class": "com.example.campusguide.CampusDatabaseTest",
+      "status": "PASS"
+    },
+    {
+      "name": "completingAndEditingTaskPreservesDoneState",
+      "class": "com.example.campusguide.CampusDatabaseTest",
+      "status": "PASS"
+    },
+    {
+      "name": "demoIsSeededOnlyOnce",
+      "class": "com.example.campusguide.CampusDatabaseTest",
+      "status": "PASS"
+    },
+    {
+      "name": "deletingNoteUnlinksPlaceWithoutDeletingIt",
+      "class": "com.example.campusguide.CampusDatabaseTest",
+      "status": "PASS"
+    }
+  ]
+}

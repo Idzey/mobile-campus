@@ -1,0 +1,152 @@
+{
+  "source": "User supplied .dark OKLCH tokens",
+  "mode": "dark only",
+  "oklch": {
+    "background": [
+      0.2321,
+      0.0095,
+      116.3271
+    ],
+    "foreground": [
+      0.9947,
+      0.0184,
+      113.3256
+    ],
+    "card": [
+      0.2774,
+      0.0126,
+      113.8229
+    ],
+    "popover": [
+      0.2064,
+      0.0079,
+      118.5024
+    ],
+    "primary": [
+      0.8939,
+      0.1387,
+      90.4666
+    ],
+    "primary_foreground": [
+      0.2917,
+      0.0387,
+      90.7271
+    ],
+    "secondary": [
+      0.7737,
+      0.1364,
+      46.2016
+    ],
+    "secondary_foreground": [
+      0.2583,
+      0.0355,
+      44.9584
+    ],
+    "muted": [
+      0.2774,
+      0.0126,
+      113.8229
+    ],
+    "muted_foreground": [
+      0.843,
+      0.0069,
+      115.729
+    ],
+    "accent": [
+      0.6135,
+      0.0928,
+      91.0451
+    ],
+    "accent_foreground": [
+      0.9538,
+      0.0606,
+      90.7912
+    ],
+    "destructive": [
+      0.7058,
+      0.1936,
+      8.454
+    ],
+    "destructive_foreground": [
+      0.2387,
+      0.0525,
+      6.1571
+    ],
+    "border": [
+      0.321,
+      0.0155,
+      112.4223
+    ],
+    "input": [
+      0.365,
+      0.0188,
+      119.7342
+    ],
+    "ring": [
+      0.7007,
+      0.1304,
+      84.635
+    ],
+    "chart_1": [
+      0.8939,
+      0.1387,
+      90.4666
+    ],
+    "chart_2": [
+      0.7737,
+      0.1364,
+      46.2016
+    ],
+    "chart_3": [
+      0.8361,
+      0.1422,
+      130.7136
+    ],
+    "chart_4": [
+      0.7058,
+      0.1936,
+      8.454
+    ],
+    "chart_5": [
+      0.7409,
+      0.1215,
+      290.6761
+    ],
+    "sidebar": [
+      0.2064,
+      0.0079,
+      118.5024
+    ],
+    "sidebar_accent": [
+      0.2774,
+      0.0126,
+      113.8229
+    ]
+  },
+  "srgb": {
+    "background": "#1D1E19",
+    "foreground": "#FDFFF1",
+    "card": "#282922",
+    "popover": "#171814",
+    "primary": "#FFD866",
+    "primary_foreground": "#332B14",
+    "secondary": "#FC9867",
+    "secondary_foreground": "#321E15",
+    "muted": "#282922",
+    "muted_foreground": "#CBCCC7",
+    "accent": "#99823D",
+    "accent_foreground": "#FFEFC2",
+    "destructive": "#FF6188",
+    "destructive_foreground": "#33131B",
+    "border": "#33342B",
+    "input": "#3D4035",
+    "ring": "#C4972A",
+    "chart_1": "#FFD866",
+    "chart_2": "#FC9867",
+    "chart_3": "#A9DC76",
+    "chart_4": "#FF6188",
+    "chart_5": "#AB9DF2",
+    "sidebar": "#171814",
+    "sidebar_accent": "#282922"
+  }
+}

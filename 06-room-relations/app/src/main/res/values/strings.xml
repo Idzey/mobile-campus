@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Учебная база</string>
+    <string name="eyebrow">ПРАКТИКА 06 · ROOM</string>
+    <string name="title">Студенты и курсы</string>
+    <string name="subtitle">Три таблицы. Два типа связей. Все изменения сохраняются в базе данных.</string>
+    <string name="summary">Студенты: %1$d · Курсы: %2$d · Записи: %3$d</string>
+    <string name="summary_empty">Студенты: 0 · Курсы: 0 · Записи: 0</string>
+    <string name="demo">Добавить демоданные</string>
+    <string name="add_title">Пополнить справочники</string>
+    <string name="student_hint">Имя студента</string>
+    <string name="course_hint">Название курса</string>
+    <string name="add_student">Добавить студента</string>
+    <string name="add_course">Добавить курс</string>
+    <string name="enroll_title">Запись на курс</string>
+    <string name="student_label">Студент</string>
+    <string name="course_label">Курс</string>
+    <string name="enroll">Записать на курс</string>
+    <string name="unenroll">Отменить запись</string>
+    <string name="one_title">Один ко многим · 1:N</string>
+    <string name="one_explanation">students → enrollments: у одного студента может быть несколько записей на курсы. Каждая запись принадлежит одному студенту.</string>
+    <string name="one_empty">Добавьте студента или загрузите демоданные.</string>
+    <string name="no_enrollments">У выбранного студента пока нет записей.</string>
+    <string name="one_header">%1$s — записей: %2$d</string>
+    <string name="enrollment_row">• studentId=%1$d → courseId=%2$d\n  %3$s · %4$s</string>
+    <string name="many_title">Многие ко многим · M:N</string>
+    <string name="many_explanation">students ↔ courses через enrollments: студент посещает несколько курсов, на каждом курсе учатся несколько студентов.</string>
+    <string name="many_empty">Добавьте студентов, курсы и свяжите их записью.</string>
+    <string name="student_courses">%1$s → %2$s</string>
+    <string name="course_students">%1$s ← %2$s</string>
+    <string name="no_courses">нет курсов</string>
+    <string name="no_students">нет студентов</string>
+    <string name="reverse_title">Обратная связь: курсы → студенты</string>
+    <string name="empty_name">Введите название.</string>
+    <string name="student_added">Студент добавлен.</string>
+    <string name="course_added">Курс добавлен.</string>
+    <string name="duplicate_student">Студент с таким именем уже есть.</string>
+    <string name="duplicate_course">Курс с таким названием уже есть.</string>
+    <string name="enrolled">Студент записан на курс.</string>
+    <string name="duplicate_enrollment">Этот студент уже записан на выбранный курс.</string>
+    <string name="unenrolled">Запись на курс отменена.</string>
+    <string name="missing_enrollment">Такой записи нет.</string>
+    <string name="select_both">Сначала добавьте и выберите студента и курс.</string>
+    <string name="demo_added">Демоданные добавлены. Можно изучать связи.</string>
+    <string name="db_error">Не удалось выполнить операцию с базой данных.</string>
+    <string name="schema_note">Таблицы: students, courses, enrollments. Составной ключ (studentId, courseId) исключает повторные записи; внешние ключи поддерживают целостность данных.</string>
+</resources>

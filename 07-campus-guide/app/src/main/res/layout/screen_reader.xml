@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="18dp" android:paddingEnd="18dp" android:paddingTop="14dp" android:paddingBottom="24dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <ImageButton style="@style/IconButton" android:id="@+id/buttonBack" android:src="@drawable/ic_back" android:contentDescription="@string/note_back"/>
+            <TextView style="@style/TextBody" android:text="@string/note_placeholder" android:layout_width="0dp" android:layout_weight="1"/>
+            <ImageButton style="@style/IconButton" android:id="@+id/buttonFavorite" android:src="@drawable/ic_star" android:contentDescription="@string/favorite_add"/>
+            <ImageButton style="@style/IconButton" android:id="@+id/buttonNoteMenu" android:src="@drawable/ic_more" android:contentDescription="@string/edit"/>
+        </LinearLayout>
+        <TextView style="@style/TextHero" android:text="@string/note_placeholder" android:id="@+id/textNoteTitle" android:layout_marginTop="16dp"/>
+        <TextView style="@style/TextBody" android:text="@string/note_placeholder" android:id="@+id/textNoteMeta" android:layout_marginTop="10dp" android:textSize="12sp"/>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/line" android:layout_marginTop="18dp" android:layout_marginBottom="18dp"/>
+        <TextView style="@style/TextBody" android:text="@string/note_placeholder" android:id="@+id/textNoteBody" android:textSize="15sp" android:textColor="@color/ink" android:textIsSelectable="true" android:lineSpacingExtra="6dp"/>
+        <TextView style="@style/TextHeading" android:text="@string/note_links" android:layout_marginTop="28dp" android:layout_marginBottom="8dp"/>
+        <LinearLayout android:id="@+id/linkedPlaces" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_list_group" android:paddingStart="12dp" android:paddingEnd="12dp"/>
+        <TextView style="@style/TextBody" android:text="@string/no_note_links" android:id="@+id/textLinksEmpty" android:layout_marginTop="8dp"/>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

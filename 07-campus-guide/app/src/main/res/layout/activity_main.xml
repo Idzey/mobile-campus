@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/page">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="18dp" android:paddingEnd="8dp">
+        <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_launcher" android:contentDescription="@null"/>
+        <TextView style="@style/TextHeading" android:text="@string/brand" android:layout_width="0dp" android:layout_weight="1" android:paddingStart="10dp" android:textSize="18sp"/>
+        <ImageButton style="@style/IconButton" android:id="@+id/buttonHelp" android:src="@drawable/ic_help" android:contentDescription="@string/help"/>
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/line"/>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <include android:id="@+id/placesScreen" layout="@layout/screen_places"/>
+        <include android:id="@+id/notesScreen" layout="@layout/screen_notes" android:visibility="gone"/>
+        <include android:id="@+id/planScreen" layout="@layout/screen_plan" android:visibility="gone"/>
+        <include android:id="@+id/readerScreen" layout="@layout/screen_reader" android:visibility="gone"/>
+        <LinearLayout android:id="@+id/loadingPanel" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:background="@color/page" android:padding="32dp">
+            <ProgressBar android:id="@+id/progressLoading" android:layout_width="32dp" android:layout_height="32dp"/>
+            <TextView style="@style/TextBody" android:text="@string/loading" android:id="@+id/textLoading" android:gravity="center" android:layout_marginTop="16dp"/>
+            <com.google.android.material.button.MaterialButton style="@style/CompactButton" android:id="@+id/buttonRetry" android:text="@string/retry" android:visibility="gone"/>
+        </LinearLayout>
+    </FrameLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/line"/>
+    <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@+id/navigation" android:layout_width="match_parent" android:layout_height="64dp" android:minHeight="64dp" android:background="@color/page" app:backgroundTint="@color/page" app:elevation="0dp" app:menu="@menu/navigation" app:labelVisibilityMode="labeled" app:itemHorizontalTranslationEnabled="false" app:itemIconSize="21dp" app:itemIconTint="@color/navigation_icon" app:itemTextColor="@color/navigation_text" app:itemTextAppearanceActive="@style/CampusNavigationLabel" app:itemTextAppearanceInactive="@style/CampusNavigationLabel" app:itemActiveIndicatorStyle="@style/CampusNavigationIndicator" app:itemPaddingTop="7dp" app:itemPaddingBottom="5dp"/>
+</LinearLayout>

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "all_stored_rows_preserved": true,
+  "schema_identity_preserved": true,
+  "counts": {
+    "campus_maps": 2,
+    "places": 8,
+    "notes": 5,
+    "day_tasks": 4,
+    "app_meta": 1
+  }
+}

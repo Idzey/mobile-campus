@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/page_background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/eyebrow" android:textColor="@color/accent" android:textSize="12sp" android:letterSpacing="0.08" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/title" android:textAppearance="@style/LabTitle" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/subtitle" android:textAppearance="@style/LabBody" />
+        <com.google.android.material.card.MaterialCardView style="@style/LabCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="300dp">
+                <ImageView android:id="@+id/imagePhoto" android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:scaleType="fitCenter" android:contentDescription="@string/preview_description" />
+                <TextView android:id="@+id/textEmpty" android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:text="@string/empty_preview" android:textAppearance="@style/LabHeading" />
+            </FrameLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:id="@+id/buttonCapture" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:minHeight="56dp" android:text="@string/capture" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="@string/photo_title" android:textAppearance="@style/LabHeading" />
+        <TextView android:id="@+id/textPhotoInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+            android:text="@string/no_photo" android:textAppearance="@style/LabBody" android:textIsSelectable="true" />
+        <com.google.android.material.card.MaterialCardView style="@style/LabCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/how_title" android:textAppearance="@style/LabHeading" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/how_text" android:textAppearance="@style/LabBody" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

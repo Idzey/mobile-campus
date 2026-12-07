@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Личный файл</string>
+    <string name="eyebrow">ПРАКТИКА 04 · ХРАНИЛИЩЕ</string>
+    <string name="title">Личный файл</string>
+    <string name="subtitle">Запишите текст во внутреннее хранилище и прочитайте его обратно.</string>
+    <string name="editor_title">Что сохраним?</string>
+    <string name="input_hint">Текст заметки</string>
+    <string name="sample_text">Привет! Это моя первая запись во внутреннем хранилище Android.</string>
+    <string name="save">Записать файл</string>
+    <string name="read">Прочитать файл</string>
+    <string name="clear_editor">Очистить поле</string>
+    <string name="file_title">notes.txt · UTF-8</string>
+    <string name="no_file">Файл ещё не создан. Нажмите «Записать файл».</string>
+    <string name="file_info">Размер: %1$d байт\nПуть: %2$s</string>
+    <string name="result_title">Прочитано из файла</string>
+    <string name="result_empty">Здесь появится содержимое после чтения.</string>
+    <string name="empty_file">Файл прочитан. Он пуст.</string>
+    <string name="saved">Записано: %1$d байт. Теперь можно прочитать файл.</string>
+    <string name="loaded">Файл прочитан из внутреннего хранилища.</string>
+    <string name="missing">Сначала запишите файл: notes.txt пока не существует.</string>
+    <string name="io_error">Не удалось выполнить операцию с файлом.</string>
+    <string name="privacy">Файл хранится в filesDir этого приложения и сохраняется после его закрытия. Разрешение на доступ к памяти не требуется.</string>
+</resources>

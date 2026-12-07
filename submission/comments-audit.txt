@@ -1,0 +1,8 @@
+Source comment audit - projects 04-07
+Scope: Kotlin, Kotlin Gradle, XML, TOML and project property files.
+Generated Gradle launchers and third-party license notices are preserved.
+
+04-internal-storage: PASS; removed 1 comments from 1 files.
+05-camera-capture: PASS; removed 3 comments from 2 files.
+06-room-relations: PASS; removed 6 comments from 4 files.
+07-campus-guide: PASS; removed 4 comments from 2 files.

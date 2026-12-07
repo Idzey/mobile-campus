@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "theme": "dark only",
+  "map_removed": true,
+  "system_light_theme_checked": true,
+  "checks": [
+    "directory search",
+    "category filter",
+    "section filter",
+    "place to note navigation",
+    "note creation and favorites",
+    "create room in selected section",
+    "create linked task",
+    "complete task",
+    "database links and persistence after restart"
+  ],
+  "timeline": [
+    {
+      "seconds": 0.0,
+      "step": "Campus directory, search and categories"
+    },
+    {
+      "seconds": 19.8,
+      "step": "Place details and linked note"
+    },
+    {
+      "seconds": 31.1,
+      "step": "Create a note and save it to favorites"
+    },
+    {
+      "seconds": 70.9,
+      "step": "Choose a section and create a room"
+    },
+    {
+      "seconds": 112.9,
+      "step": "Add a linked task and complete it"
+    }
+  ]
+}

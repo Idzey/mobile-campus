@@ -1,0 +1,8 @@
+<resources>
+    <color name="accent">#315C45</color>
+    <color name="page_background">#EDF5EE</color>
+    <color name="ink">#202A32</color>
+    <color name="muted">#5C6873</color>
+    <color name="outline">#CDD5DC</color>
+    <color name="white">#FFFFFF</color>
+</resources>
