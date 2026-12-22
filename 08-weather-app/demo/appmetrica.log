@@ -1,26 +1,8 @@
-﻿12-22 15:40:10.517  2730  2730 I QuietSkyAnalytics: AppMetrica activated
-12-22 15:40:10.517  2730  2730 I QuietSkyAnalytics: Event reported: app_open
-12-22 15:40:15.101  2730  2730 I QuietSkyAnalytics: Event reported: weather_loaded
-12-22 15:40:15.690  2730  2730 I QuietSkyAnalytics: Event reported: profile_open
-12-22 15:40:28.666  2730  2959 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: app_open
-12-22 15:42:44.682  2730  2730 I QuietSkyAnalytics: Event reported: weather_refresh
-12-22 15:42:45.972  2730  2730 I QuietSkyAnalytics: Event reported: weather_loaded
-12-22 15:42:49.507  2730  2730 I QuietSkyAnalytics: Event reported: profile_open
-12-22 15:42:52.071  2730  2730 I QuietSkyAnalytics: Event reported: demo_event
-12-22 15:42:52.873  2730  2959 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: weather_loaded
-12-22 15:42:52.873  2730  2959 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: profile_open
-12-22 15:42:52.873  2730  2959 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: weather_refresh
-12-22 15:42:52.873  2730  2959 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: weather_loaded
-12-22 15:42:52.874  2730  2959 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: profile_open
-12-22 15:43:18.306  2730  2730 I QuietSkyAnalytics: Event reported: demo_event
-12-22 15:43:19.015  2730  2959 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: demo_event
-12-22 15:47:33.118  2730  2959 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: demo_event
-12-22 15:49:43.216  2730  2730 I QuietSkyAnalytics: Event reported: profile_open
-12-22 15:50:00.342  2730  2730 I QuietSkyAnalytics: Event reported: registration_success
-12-22 15:50:15.034  2730  2730 I QuietSkyAnalytics: Event reported: logout
-12-22 15:50:22.761  2730  2730 I QuietSkyAnalytics: Event reported: login_success
-12-22 15:50:29.701  2730  2730 I QuietSkyAnalytics: Event reported: demo_event
-12-22 15:50:30.912  2730  2959 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: profile_open
-12-22 15:50:30.912  2730  2959 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: registration_success
-12-22 15:50:30.913  2730  2959 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: logout
-12-22 15:50:30.913  2730  2959 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: login_success
+12-22 16:05:02.057  2094  2094 I QuietSkyAnalytics: Event reported: weather_refresh
+12-22 16:05:02.483  2094  2094 I QuietSkyAnalytics: Event reported: weather_loaded
+12-22 16:05:08.438  2094  2094 I QuietSkyAnalytics: Event reported: demo_event
+12-22 16:05:08.551  2094  2383 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: weather_refresh
+12-22 16:05:08.551  2094  2383 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: weather_loaded
+12-22 16:05:08.551  2094  2383 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: profile_open
+12-22 16:05:13.250  2094  2094 I QuietSkyAnalytics: Event reported: demo_event
+12-22 16:05:13.354  2094  2383 I AppMetrica: [com.mobilecampus.weather] : [app-key] [66-IAA-NC] Event sent: demo_event

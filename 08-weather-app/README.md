@@ -37,6 +37,8 @@
 
 ## 2. Видео получения погоды с API
 
+Все три видеодемонстрации записаны на Android-эмуляторе и содержат подписи действий и подтверждения из логов. Формат MP4 / H.264, 1080 × 1920, постоянная частота 30 кадров/с, без звука.
+
 Готовая запись с Android-эмулятора: [weather-api.mp4](demo/weather-api.mp4). На видео выполнены обновление прогноза для Москвы и поиск Казани. Оба города успешно загружены из Open-Meteo. [Лог HTTP 200](demo/weather-api.log).
 
 Скриншоты: [Москва](demo/weather.png), [Казань](demo/kazan.png), [профиль](demo/profile.png).
@@ -59,7 +61,7 @@
 
 Готовая запись с Android-эмулятора: [firebase.mp4](demo/firebase.mp4). На записи показаны успешная регистрация, выход и повторный вход с одним тестовым аккаунтом. [Лог Firebase](demo/firebase.log) подтверждает все три операции. [Скриншот авторизованного профиля](demo/firebase-registration.png).
 
-Тестовый пользователь создан с адресом `quietsky.954583@example.com`. Его можно найти в [Firebase Authentication → Users](https://console.firebase.google.com/).
+Тестовый пользователь создан с адресом `quiets.demo.955463@example.com`. Его можно найти в [Firebase Authentication → Users](https://console.firebase.google.com/).
 
 После подключения проекта откройте «Профиль».
 
