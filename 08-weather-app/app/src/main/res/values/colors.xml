@@ -1,0 +1,10 @@
+<resources>
+    <color name="background">#F4F7F2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#17352E</color>
+    <color name="muted">#63766E</color>
+    <color name="accent">#176B59</color>
+    <color name="line">#DCE7DF</color>
+    <color name="hero_text">#FFFFFF</color>
+    <color name="hero_muted">#D4ECE3</color>
+</resources>

@@ -26,3 +26,7 @@
 ## Остальные проверки
 
 [XML и View Binding](xml-layout-audit.txt), [удаление комментариев](comments-audit.txt). Материалы предыдущих заданий 01–06 сохранены в этой папке.
+
+## Погода по городам
+
+[Исходный проект и инструкция](../08-weather-app/README.md), [APK](../08-weather-app/demo/QuietSky.apk), [видео Retrofit](../08-weather-app/demo/weather-api.mp4), [видео Firebase](../08-weather-app/demo/firebase.mp4), [видео AppMetrica](../08-weather-app/demo/appmetrica.mp4).

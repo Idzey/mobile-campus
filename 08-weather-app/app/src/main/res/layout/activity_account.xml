@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <Button android:id="@+id/backButton" style="@style/SecondaryButton" android:layout_width="wrap_content" android:layout_height="48dp" android:text="‹  Погода" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ваш профиль" android:textSize="32sp" android:fontFamily="sans-serif-medium" android:textColor="@color/ink" android:layout_marginTop="24dp" />
+        <TextView style="@style/Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Войдите в аккаунт или зарегистрируйтесь." android:layout_marginTop="6dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp" android:background="@drawable/bg_card" android:layout_marginTop="24dp">
+            <TextView style="@style/Heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Аккаунт" />
+            <TextView android:id="@+id/authState" style="@style/Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:accessibilityLiveRegion="polite" />
+            <LinearLayout android:id="@+id/authForm" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                <EditText android:id="@+id/emailInput" style="@style/Input" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="18dp" android:hint="Электронная почта" android:inputType="textEmailAddress" android:autofillHints="emailAddress" />
+                <EditText android:id="@+id/passwordInput" style="@style/Input" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="10dp" android:hint="Пароль (от 6 символов)" android:inputType="textPassword" android:autofillHints="password" />
+                <Button android:id="@+id/signInButton" style="@style/ActionButton" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="16dp" android:text="Войти" />
+                <Button android:id="@+id/registerButton" style="@style/SecondaryButton" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="8dp" android:text="Создать аккаунт" />
+            </LinearLayout>
+            <Button android:id="@+id/logoutButton" style="@style/SecondaryButton" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="16dp" android:text="Выйти из аккаунта" android:visibility="gone" />
+            <ProgressBar android:id="@+id/authProgress" android:layout_width="32dp" android:layout_height="32dp" android:layout_gravity="center" android:layout_marginTop="12dp" android:visibility="gone" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp" android:background="@drawable/bg_card" android:layout_marginTop="16dp">
+            <TextView style="@style/Heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="AppMetrica" />
+            <TextView android:id="@+id/analyticsState" style="@style/Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:accessibilityLiveRegion="polite" />
+            <Button android:id="@+id/testEventButton" style="@style/SecondaryButton" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="14dp" android:text="Отправить тестовое событие" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
